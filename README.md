@@ -16,7 +16,7 @@
 
 ## 📋 Overview
 
-This project implements a **two-layer fully-connected neural network** to classify handwritten digits from the MNIST dataset, built entirely from scratch using NumPy—without relying on high-level frameworks like TensorFlow or Keras. This is an **educational implementation** designed to deepen your understanding of how neural networks work at the mathematical and computational level.
+This project implements a **two-layer fully-connected neural network** to classify handwritten digits from the MNIST dataset, built entirely from scratch using NumPy—without relying on high-level frameworks like TensorFlow or Keras. This is an **educational implementation** designed to deepen your understanding of how neural networks work at the mathematical and computational level
 
 ### 🎯 Key Features
 
